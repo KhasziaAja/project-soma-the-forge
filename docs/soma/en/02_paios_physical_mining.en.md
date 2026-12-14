@@ -4,11 +4,13 @@
 
 ## Overview & Purpose
 
-This module defines the specifications of **PAIOS (Physical-AI OS)**, an edge sensing infrastructure that captures human physical kinematics and involuntary physiological signals with zero friction (15-second attachment / camera-free 2-point mode), refining them into high-purity training datasets for Physical AI foundation models (VLA). It formalizes the **PoU V2.1 (Proof of Usefulness) Anti-Cheat Fortress** against mechanical spoofing and data poisoning, along with the composite validity scoring function $\text{PoU}_{\text{valid}}(t)$ integrating the DFA chaos scaling exponent $\alpha$ and electromechanical delay $T_{\text{rise}}$.
+> **Maturity status:** PoU V2.1 (Proof of Usefulness; note the Issues file uses "Proof of Uniqueness" for PoU — terminology to be unified) is [Hypothesis] / [Needs empirical validation] / [Not implemented]. The DFA $\alpha$ band, the $80\text{--}120\text{ ms}$ rise-time band, the gate weights, and the $0.80$ acceptance threshold are provisional parameters without published FAR/FRR measurements; no spoofing class is established as excluded. Open question: `issues/SOMA_ISSUES_EN.md` Top-15 #3.
+
+This module defines the specifications of **PAIOS (Physical-AI OS)**, an edge sensing infrastructure that captures human physical kinematics and involuntary physiological signals with zero friction (15-second attachment / camera-free 2-point mode), refining them into high-purity training datasets for Physical AI foundation models (VLA). It formalizes the **PoU V2.1 (Proof of Usefulness) Anti-Cheat design** [Hypothesis / Needs empirical validation] against mechanical spoofing and data poisoning, along with the composite validity scoring function $\text{PoU}_{\text{valid}}(t)$ integrating the DFA chaos scaling exponent $\alpha$ and electromechanical delay $T_{\text{rise}}$.
 
 ## 2.1 Ambient Sensing & "Zero-Touch / 15-Second Deployment" Protocol
 
-The operational success of physical kinematic mining via PAIOS depends on completely eliminating psychological and physical friction for workers and residents. Because designs requiring manual data entry, button presses, manual calibration, or frequent charging trigger immediate field rejection, the system enforces the following "Zero-Touch / 15-Second Deployment" architecture:
+The operational success of physical kinematic mining via PAIOS depends on minimizing psychological and physical friction [Hypothesis] for workers and residents. Because designs requiring manual data entry, button presses, manual calibration, or frequent charging trigger immediate field rejection, the system enforces the following "Zero-Touch / 15-Second Deployment" architecture:
 
 ```text
 +-----------------------------------------------------------------------------------+
@@ -115,7 +117,7 @@ Payoff matrix for the "Work-to-Earn Attachment Incentive & 3-Month Holdback Game
 | | Verification Protocol: Validated (Released after 90 Days) | Verification Protocol: Poisoning Detected (Immediate Slashing) |
 | :--- | :---: | :---: |
 | **Miner: Authentic Attachment & Daily Activity** | $(+R_{\text{mining}} + R_{\text{R2S}} - C_{\text{wear}}, \; +V_{\text{DaaS}})$ | $(0, \; 0)$ (Negligible false-positive rate) |
-| **Miner: Mechanical Vibration / Spoofing** | $(0, \; 0)$ (Pass probability $\approx 0$ via PoU V2.1) | $(-S_{\text{holdback}} - C_{\text{cheat}}, \; +\text{SlashedPool})$ |
+| **Miner: Mechanical Vibration / Spoofing** | $(0, \; 0)$ (Pass probability hypothesized to be low via PoU V2.1 [Needs empirical validation: no FAR/FRR measurement yet]) | $(-S_{\text{holdback}} - C_{\text{cheat}}, \; +\text{SlashedPool})$ |
 
 * **Equilibrium Condition:** During the 3-month (90-day) payout holdback window, multiple longitudinal reverse-forensic audits (including cross-session gait entropy checks) run asynchronously. Even if a spoofing attempt bypasses real-time edge checks momentarily, it is detected prior to settlement release, resulting in full forfeiture of accrued holdback funds $S_{\text{holdback}}$. Consequently, authentic attachment during normal daily motion holds as the unique strictly dominant strategy.
 
@@ -155,23 +157,23 @@ $$
 
 * $\mathbb{I}_{\text{PUF}} \in \{0, 1\}$: SoC Hardware Enclave cryptographic signature verification flag.
 * $w_{\text{kin}} + w_{\text{bio}} = 1.0$ (standard weights: $w_{\text{kin}} = 0.40, \; w_{\text{bio}} = 0.60$), $\lambda_{\alpha} = 2.0, \; \lambda_{T} = 1.0$.
-* Only packets satisfying $\text{PoU}_{\text{valid}}(t) \ge 0.80$ are accepted into the VLA foundation-model training pipeline and credited with R2S offsets.
+* Only packets satisfying $\text{PoU}_{\text{valid}}(t) \ge 0.80$ are accepted into the VLA foundation-model training pipeline and credited with R2S offsets. [Defined as a provisional threshold: the value 0.80, the weights $w_{\text{kin}}/w_{\text{bio}}$, and the $\lambda$ coefficients have no published empirical basis yet — Needs empirical validation, SOMA Issues Top-15 #3.]
 
 ### 4) Anti-Fragile Red-Teaming
 
 1. **Attack Vector 2-A: Mechanical Mimicry Spoofing via Washing Machines, EMS, or Servo Robots**
    * **Attack Scenario:** Malicious actors attach wearable modules to washing machines, massage chairs, or programmed robotic arms to simulate human labor trajectories and farm mining credits at scale.
-   * **Defensive Countermeasures:** Dual physical gating via Formula 2.1 (DFA chaos exponent $\alpha \in (0.75, 1.25)$) and Formula 2.2 (EMG-preceding delay $T_{\text{rise}} \in [80, 120]\text{ ms}$) eliminates periodic mechanical oscillation and external electrical stimulation ($100\%$ rejection). Additionally, longitudinal gait and postural entropy audits executed during the 90-day holdback period slash all accrued rewards upon detecting synthetic repetition.
+   * **Defensive Countermeasures:** Dual physical gating via Formula 2.1 (DFA chaos exponent $\alpha \in (0.75, 1.25)$) and Formula 2.2 (EMG-preceding delay $T_{\text{rise}} \in [80, 120]\text{ ms}$) is hypothesized to reject periodic mechanical oscillation and external electrical stimulation [Hypothesis / Needs empirical validation]. This is not an established $100\%$ rejection: $\alpha \approx 1$ (pink-noise-like) signals are generatable, series length/window, arrhythmia, medication, and age effects are unspecified, and a delay-mimicking EMS attacker is not excluded by the current attacker model (SOMA Issues Top-15 #3). Additionally, longitudinal gait and postural entropy audits executed during the 90-day holdback period slash all accrued rewards upon detecting synthetic repetition.
 2. **Attack Vector 2-B: PCB Probing & Synthetic Waveform Injection (Hardware Interposer Attack)**
    * **Attack Scenario:** Attackers disassemble wearable modules and splice a synthetic signal generator onto the trace between sensor transducers and the microcontroller.
-   * **Defensive Countermeasures:** Sensing transducers and the TPM/PUF cryptographic core are co-packaged within a single monolithic silicon die (SoC Enclave), eliminating any external plaintext bus and physically preventing hardware interposer injection.
+   * **Defensive Countermeasures:** Sensing transducers and the TPM/PUF cryptographic core are co-packaged within a single monolithic silicon die (SoC Enclave), intended to eliminate any external plaintext bus and impede hardware interposer injection [Hypothesis: TPM/PUF signing does not authenticate the analog front-end or body attachment; modules such as insole/IMU/patch/mmWave remain separate enclosures — Needs empirical validation].
 
 ## 2.3 Boundary Conditions & Known Limitations (Open Issues)
 
 * **Assumptions:** Electromechanical delay (EMD) gating in this chapter assumes users possess intact neuromuscular conduction pathways without implanted cardiac pacemakers or severe neurodegenerative conditions (designated welfare-exemption profiles apply to eligible individuals).
 * **Failure Modes:**
-  * Surface EMG electrode impedance spikes caused by heavy perspiration, dry skin, or body hair under the neck/lumbar patch, leading to intermittent signal dropout (See: [ISSUE-002](../../../issues/SOMA_ISSUES_EN.md)).
-  * Temporary drift in DFA $\alpha$ estimates during high-intensity industrial motion artifacts (See: [ISSUE-003](../../../issues/SOMA_ISSUES_EN.md)).
+  * Surface EMG electrode impedance spikes caused by heavy perspiration, dry skin, or body hair under the neck/lumbar patch, leading to intermittent signal dropout (See: Top-15 #3, PoU validity, in [SOMA_ISSUES_EN.md](../../../issues/SOMA_ISSUES_EN.md); note: ISSUE-002 in that file concerns wash durability, not this risk).
+  * Temporary drift in DFA $\alpha$ estimates during high-intensity industrial motion artifacts (See: Top-15 #3, PoU validity, in [SOMA_ISSUES_EN.md](../../../issues/SOMA_ISSUES_EN.md); note: ISSUE-003 in that file concerns zero-calibration posture correction, not this risk).
 * **Verification / PoC Requirements:** Field validation across $N = 100$ human subjects using monolithic SoC prototypes to verify False Rejection Rate ($\text{FRR} < 1.5\%$) and False Acceptance Rate ($\text{FAR} < 0.01\%$).
 
 [← Chapter 1: Executive Summary & System Architecture](./01_system_topology.en.md) | [Back to Index](../../../README.md) | [Chapter 3: Autonomous B2B Task Guild →](./03_soma_guild_b2b.en.md)

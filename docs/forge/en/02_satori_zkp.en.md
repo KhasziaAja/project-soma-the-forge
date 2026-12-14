@@ -4,11 +4,13 @@
 
 ## Overview & Purpose
 
-This module defines the specifications of the SATORI engine—which completely strips social and organizational context (such as corporate names, patent exposure, and reputational risks) from raw corporate experimental and failure logs (ingredient labeling) to perform manifold compression in high-dimensional parameter spaces and complementary space phase transitions (automated derivation of successful recipes)—alongside the Zero-Knowledge Proof (ZKP) pipeline enabling stealth queries.
+> **Maturity status:** Context detachment, the enclosure rate $S_{\text{rate}}$, and the complementary-space candidate $\mathbf{x}^*$ are [Hypothesis] / [Needs empirical validation] / [Not implemented]. $S_{\text{rate}}$ depends on the (unknown) true success region and on a learner-dependent latent-space volume; $\mathbf{x}^*$ is a candidate-generation heuristic (a point far from known failures), not an established success recipe — feasibility and success probability are not included. Open questions: `issues/FORGE_ISSUES_EN.md` ISSUE-009 ($S_{\text{rate}}$ threshold reachability), ISSUE-007 (identity leaks), Part 1 Crypto / AI Privacy (de-anonymization).
+
+This module defines the specifications of the SATORI engine—which is designed to strip social and organizational context (such as corporate names, patent exposure, and reputational risks) from raw corporate experimental and failure logs (ingredient labeling) [Hypothesis: completeness of stripping is not established] to perform manifold compression in high-dimensional parameter spaces and complementary space phase transitions (candidate derivation toward successful recipes [Hypothesis])—alongside the Zero-Knowledge Proof (ZKP) pipeline enabling stealth queries.
 
 ## 2.1 Algorithmic Principles and Geometric Interpretation
 
-SATORI is an AI engine that completely detaches social and organizational contexts—such as "company names," "trademarks," "patent risks," and "reputational risks"—from submitted raw experimental and failure data, abstracting them into 100% pure "physical and logical boundary conditions (Ingredient Labeling)."
+SATORI is a proposed AI engine [Not implemented] designed to detach social and organizational contexts—such as "company names," "trademarks," "patent risks," and "reputational risks"—from submitted raw experimental and failure data, abstracting them toward "physical and logical boundary conditions (Ingredient Labeling)" [Hypothesis: residual identity leakage via domain jargon, unique structures, or geometric features is an open risk — FORGE ISSUE-007 and Part 1 Crypto / AI Privacy].
 
 ```text
 [ RAW Failure Logs / Lab Notes ] ──(Contains corporate/personal names & jargon)
@@ -125,7 +127,7 @@ We present the game-theoretic design between buyer enterprises and data-providin
 
 Data-purchasing enterprises face insider risks where their R&D roadmaps (search queries) leak externally. Because SATORI executes ZKP reverse matching (Stealth Query) using an encrypted query $\mathbf{q}$, enterprises can verify whether they are about to step onto a "landmine (known failure region)" while keeping their search intent strictly confidential.
 
-Meanwhile, for data providers ($N$ nodes), even discarded logs that hold zero standalone value automatically earn perpetual royalties (lump-sum distribution pool) proportional to their Bottleneck Resolution Score (BRS) the moment they combine with other companies' failure logs to cross the phase-transition critical point (enclosure rate $S_{\text{rate}} \ge 0.99$).
+Meanwhile, for data providers ($N$ nodes), even discarded logs that hold zero standalone value would, under the proposed rules [Hypothesis / Not implemented], earn royalties (lump-sum distribution pool) proportional to their Bottleneck Resolution Score (BRS) when combined logs cross the phase-transition critical point (enclosure rate $S_{\text{rate}} \ge 0.99$; threshold reachability in niche domains is open — FORGE ISSUE-009).
 
 **Non-Selfish Optimal Behavioral Policy for Each Data-Providing Node:**
 
@@ -184,14 +186,14 @@ We present representative attacks and vulnerabilities anticipated against the SA
    * **Defense Valve:** Integrating a "TFA Probabilistic Eraser" into the phase-transition calculation model. Data with $\text{ROOTS}_i < 0.85$ has its evaluation radius attenuated toward $\epsilon_i \to 0$. Furthermore, if conflicting reports (successful outcomes or superior technologies) arrive from independent nodes, the corresponding failure coordinates are automatically purged and manifold re-topology is dynamically executed.
 3. **Attack Vector: Preemptive Patent Filing of Auto-Derived Recipes by Mega-Tech (Patent Troll Attack)**
    * **Method:** Mega-tech corporations monitor successful recipes $\mathbf{x}^*$ automatically derived by SATORI and immediately file international patent applications under their own names to monopolize them.
-   * **Defense Valve:** Within milliseconds of the phase-transition algorithm outputting $\mathbf{x}^*$, its parameter hash is automatically stamped onto the public ledger (IP-CLEAR / GIP-NET) as "Prior Art." Consequently, any third-party patent application fails the novelty requirement under international law (PCT) and is 100% structurally invalidated.
+   * **Defense Valve:** Within milliseconds of the phase-transition algorithm outputting $\mathbf{x}^*$, its parameter hash is automatically stamped onto the public ledger (IP-CLEAR / GIP-NET) as "Prior Art." Whether this defeats novelty for a later third-party patent application is a [Hypothesis]: a hash/timestamp proves existence at a time, and prior-art effect generally requires an enabling public disclosure, which would in turn affect the discloser's own patentability/trade-secret position and conflicts with exclusive-auction designs. No "100% invalidation" is established (see FORGE ISSUE-025).
 
 ## 2.6 Boundary Conditions & Known Limitations (Open Issues)
 
 * **Assumptions:** The complementary space phase transition in this chapter assumes that physical laws in the target technological domain are continuous and that the failure region $\mathcal{K}_{\text{fail}}$ can be approximated as a connected closed set within the compressed latent space $\mathbb{R}^d$.
 * **Failure Modes:**
   * Inability to reach the $S_{\text{rate}} \ge 0.99$ critical threshold in ultra-niche domains due to data sparsity (See: [ISSUE-009](../../../issues/FORGE_ISSUES_EN.md)).
-  * Increased prover-side computational overhead resulting from growing circuit constraints in ZKP stealth matching (Groth16) (See: [ISSUE-008](../../../issues/FORGE_ISSUES_EN.md)).
+  * Increased prover-side computational overhead resulting from growing circuit constraints in ZKP stealth matching (Groth16) (no dedicated entry in [FORGE_ISSUES_EN.md](../../../issues/FORGE_ISSUES_EN.md) yet; note: ISSUE-008 in that file concerns TrashVault tacit-knowledge loss, not this risk).
 * **Verification / PoC Requirements:** Quantitative evaluation of $\mathbf{x}^*$ convergence accuracy and false-positive rates from non-convex failure regions in synthetic benchmark spaces ($d = 3, 5$).
 
 [← Chapter 1 System Overview](./01_system_overview.en.md) | [Back to Index](../../../README.md) | [Chapter 3 Proof-of-Trust Layer: ROOTS & TFA →](./03_proof_of_trust.en.md)
