@@ -6,11 +6,15 @@
 
 **Autonomous Physical-Sensing Infrastructure & Negative-IP Liquidation Engine**
 
-A unified, self-sovereign systemic framework combining edge physical sensing, a dual-mode legal fortress, and a negative-IP clearance protocol.
+A unified, self-sovereign systemic framework combining edge physical sensing, a dual-mode legal fortress [Hypothesis: unverified legal hypothesis], and a negative-IP clearance protocol [Not implemented].
+
+> **Maturity tags:** [Defined] = definition or design requirement stated in this document; [Hypothesis] = unverified claim (including unverified legal hypotheses) not yet validated by counsel, a court, a regulator, or experiment; [Not implemented] = no implementation exists yet; [Needs empirical validation] = requires a PoC or measurement before it can be relied on. Legal, anonymization, and physiological-gate claims in this repository are [Hypothesis] / [Needs empirical validation] unless explicitly tagged otherwise; they are design proposals, not legal advice or compliance guarantees.
+>
+> **成熟度タグ:** [定義済み]=本書内の定義・設計要件、[仮説]=未検証の主張（未検証の法務仮説を含む。弁護士・裁判所・規制当局・実験による検証前）、[未実装]=実装なし、[要実証]=依拠前にPoC・測定が必要。本リポジトリの法務・匿名化・生理ゲートに関する主張は、明示がない限り[仮説]／[要実証]であり、設計提案であって法的助言や準拠の保証ではない。
 
 ### Architecture Highlights
 
-* **Project SOMA (Physical-AI OS):** Zero-touch physical data mining, DFA chaos verification, asynchronous B2B task relay, and dual-mode legal boundaries (Japan Civil Code Art. 593 / US 1099-NEC).
+* **Project SOMA (Physical-AI OS):** Zero-touch physical data mining, DFA chaos verification, asynchronous B2B task relay, and dual-mode legal boundaries (Japan Civil Code Art. 593 / US 1099-NEC) [Hypothesis: unverified legal hypothesis — see SOMA Issues Top-15 #1/#2].
 
 * **The Forge:** Clearance protocol for negative IP (failed research logs), topological state transition (SATORI Engine), zero-knowledge proof binding, and dynamic royalty distribution (D&A Model).
 
@@ -228,7 +232,7 @@ flowchart TD
 
 * ⚖️ **For Legal Engineers & Regulatory Analysts:**
   $\to$ **SOMA:** [Ch.5 Legal Fortress & 0-Yen](./docs/soma/en/05_legal_fortress_0yen.en.md) | **Forge:** [Ch.6 Governance](./docs/forge/en/06_governance.en.md) & [Ch.8 Legal Compliance](./docs/forge/en/08_legal_compliance.en.md)
-  *(JP Civil Code Sec. 593 corporate separation, US AB5 / HUD FMR 1099 automation, EU AI Act 4-phase timelock, Wassenaar dual-use quarantine, multi-polar IP Vault)*
+  *(JP Civil Code Sec. 593 corporate separation, US AB5 / HUD FMR 1099 automation, EU AI Act 4-phase timelock, Wassenaar dual-use quarantine, multi-polar IP Vault — all [Hypothesis: unverified legal hypotheses], not compliance guarantees; see `issues/SOMA_ISSUES_EN.md` Top-15 #1/#2/#5/#7 and `issues/FORGE_ISSUES_EN.md` Part 1)*
 
 * 🧠 **For AI & Complex Systems Researchers:**
   $\to$ **SOMA:** [Ch.3 SOMA Guild B2B](./docs/soma/en/03_soma_guild_b2b.en.md) & [Ch.6 Resilience](./docs/soma/en/06_resilience_nasa_mode.en.md) | **Forge:** [Ch.2 SATORI & ZKP](./docs/forge/en/02_satori_zkp.en.md) & [Ch.7 The Pulse](./docs/forge/en/07_the_pulse.en.md)
