@@ -40,7 +40,7 @@ SATORI is a proposed AI engine [Not implemented] designed to detach social and o
 │     failure balls K_fail                               │
 │   ・Upon S_rate >= 0.99, differentially deriving the   │
 │     unique success solution x* passing through the gap │
-│   ・Immediate on-chain timestamping as Prior Art       │
+│   ・Immediate on-chain existence timestamping [Hypothesis: prior-art effect unverified]       │
 └────────────────────────────────────────────────────────┘
 ```
 

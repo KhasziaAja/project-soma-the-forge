@@ -138,10 +138,10 @@ We present anticipated attack vectors against this chapter's architecture along 
 
 1. **Attack Vector: Corporate Bribery and Hush-Money Silence (Bribe Attack)**
    * **Method:** An enterprise concealing a breakthrough offers $C_{\text{bribe}}$ to all internal stakeholders to maintain collective silence.
-   * **Defense Valve:** A "First-Mover 100% Exclusive Bounty" is pre-funded in escrow at the protocol layer. $R_{\text{bounty}}$ is automatically calculated from a fixed percentage (e.g., 20%) of the enterprise's projected future profits, continuously maintaining $R_{\text{bounty}} > n_{\text{insider}} \cdot C_{\text{bribe}}$. Unless the enterprise's bribery budget is infinite, the collusion pact collapses via the Prisoner's Dilemma.
+   * **Defense Valve:** [Hypothesis / research topic] A "First-Mover 100% Exclusive Bounty" pre-funded in escrow at the protocol layer, with $R_{\text{bounty}}$ calculated from a fixed percentage (e.g., 20%) of the enterprise's projected future profits so as to maintain $R_{\text{bounty}} > n_{\text{insider}} \cdot C_{\text{bribe}}$, is a design hypothesis only: the funding source, profit-estimation method, and enforcing entity are undefined, and no collapse of collusion via the Prisoner's Dilemma is established.
 2. **Attack Vector: Whistleblower Re-Identification and Retaliation (Re-Identification Attack)**
    * **Method:** Identifying and penalizing individual whistleblowers via on-chain submission timestamps, IP traffic, or token withdrawal patterns.
-   * **Defense Valve:** ZKP signatures (zk-SNARKs: Groth16 protocol) achieve membership verification with addresses and IPs completely stripped. Furthermore, awarded bounties are withdrawn incrementally through Tornado-style mixing pools and timelocked split contracts, rendering individual identification via on-chain tracking cryptographically impossible.
+   * **Defense Valve:** ZKP signatures (zk-SNARKs: Groth16 protocol) achieve membership verification with addresses and IPs completely stripped. Furthermore, incremental withdrawal through Tornado-style mixing pools and timelocked split contracts is a research topic requiring prior legal review (it may conflict with applicable law and with this protocol's compliance posture); no claim that individual identification via on-chain tracking is impossible is established [Hypothesis].
 
 ## 1.6 Boundary Conditions & Known Limitations (Open Issues)
 

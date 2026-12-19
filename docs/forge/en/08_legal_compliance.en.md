@@ -142,7 +142,7 @@ Survival probability $P_{\text{survive}}$ maintaining data confidentiality acros
 
 $$P_{\text{survive}} = 1 - \sum_{m=k}^{n} \binom{n}{m} p_{\text{comp}}^m (1 - p_{\text{comp}})^{n - m}$$
 
-* $n \ge 5, \; k \ge 4$: Standard configuration (e.g., $4$-of-$5$ threshold sharing). At $p_{\text{comp}} = 0.05$, total vault compromise probability is $1 - P_{\text{survive}} \approx 3.0 \times 10^{-5}$ ($99.997\%$ seizure-resistance survival rate).
+* $n \ge 5, \; k \ge 4$: Standard configuration (e.g., $4$-of-$5$ threshold sharing). At $p_{\text{comp}} = 0.05$, total vault compromise probability is $1 - P_{\text{survive}} \approx 3.0 \times 10^{-5}$ ($99.997\%$ in-model seizure-resistance survival rate) [Hypothesis: model-internal value assuming independent jurisdictions; ignores correlated enforcement and operator compulsion, and is not an established real-world survival rate].
 
 ## 8.5 Anti-Fragile Red-Teaming
 

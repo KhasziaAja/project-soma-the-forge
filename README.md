@@ -158,7 +158,7 @@ flowchart TD
         SAT_CRIT -- Unsaturated --> TIER1
         SAT_CRIT -- Exceeds Criticality: Trigger Phase Transition --> RECIPE_GEN[Complementary-Space Differentiation: Derive Success Recipe x*]
 
-        RECIPE_GEN --> PRIOR_ART[On-Chain Prior Art Engraving: Public Disclosure]
+        RECIPE_GEN --> PRIOR_ART[On-Chain Existence Timestamping [Hypothesis: prior-art effect unverified]]
         PRIOR_ART --> DNA_MODEL[D&A Development Model: Combine The Forge x IPEX]
 
         DNA_MODEL --> DAG_BUILD[Build Directed Acyclic Graph DAG Dependencies]
@@ -178,7 +178,7 @@ flowchart TD
         PULSE_TOPO -- Phase Shift Confirmed --> PULSE_SIG[Output True Market Forecast Signal: P_signal]
     end
 
-    subgraph SG6 [6. EU-Compliant 4-Phase Timelock Governance Circuit]
+    subgraph SG6 [6. EU-Oriented 4-Phase Timelock Governance Circuit [Hypothesis: compliance unverified]]
         SLASH --> GOV_TRIG[Fraud Detected: Trigger Scorched-Earth Protocol]
         GOV_TRIG --> GOV_P1{Phase 1: Acknowledgment ACK - 14 Days}
 
