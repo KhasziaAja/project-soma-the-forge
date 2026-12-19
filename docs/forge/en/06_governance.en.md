@@ -1,10 +1,10 @@
-# Chapter 6 Governance Anti-Corruptibility and International Compliance Circuit: EU-Compliant 4-Phase Protocol
+# Chapter 6 Governance Anti-Corruptibility and International Compliance Circuit: EU-Oriented 4-Phase Protocol [Hypothesis: compliance unverified]
 
 [← Chapter 5 Integrated Development Model: D&A & Dynamic Royalty](./05_d_and_a_model.en.md) | [Back to Index](../../../README.md) | [Chapter 7 Predictive Index: The Pulse →](./07_the_pulse.en.md)
 
 ## Overview & Purpose
 
-This module defines the specifications of the **EU-Compliant 4-Phase Timelock Governance Circuit**, reconciling the cold precision of automated smart contract execution with the procedural due process and human oversight mandates required by strict international regulations such as the EU AI Act and GDPR. It establishes graduated enforcement against unauthorized commercialization and contractual breaches (ranging from soft-landing cure settlements to Scorched Earth perpetual IP locks) alongside a bounded veto mechanism exercised by a 9-member international adjudication panel (IQ-FTC).
+This module defines the specifications of the **EU-Oriented 4-Phase Timelock Governance Circuit [Hypothesis: compliance unverified]**, reconciling the cold precision of automated smart contract execution with the procedural due process and human oversight mandates required by strict international regulations such as the EU AI Act and GDPR. It establishes graduated enforcement against unauthorized commercialization and contractual breaches (ranging from soft-landing cure settlements to Scorched Earth perpetual IP locks) alongside a bounded veto mechanism exercised by a 9-member international adjudication panel (IQ-FTC).
 
 ## 6.1 Integration of Procedural Due Process and Autonomous Execution Circuits
 

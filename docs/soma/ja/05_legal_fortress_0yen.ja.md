@@ -121,7 +121,7 @@
     "jurisdiction_mode": { "type": "string", "enum": ["JP_CIVIL_593", "US_CORP_OCCUPANCY"] },
     "housing_entity_id": { "type": "string", "pattern": "^ENT-A-[0-9]{6}$" },
     "data_entity_id": { "type": "string", "pattern": "^ENT-B-[0-9]{6}$" },
-    "capital_separation_verified": { "type": "boolean", "const": true },
+    "capital_separation_verified": { "type": "boolean", "description": "データ生産者による自己申告値であり、検証済みの適合判定・法的準拠判定ではない[仮説]。" },
     "legal_basis_code": {
       "type": "string",
       "enum": ["JP_MINPO_593_USE_LOAN", "JP_SHAKUCHI_38_40", "US_1099_NEC_AB5_EXEMPT"]
@@ -159,8 +159,8 @@
     "proof_id": { "type": "string", "format": "uuid" },
     "proving_scheme": { "type": "string", "enum": ["Groth16", "PLONK"] },
     "dp_epsilon_bound": { "type": "number", "minimum": 0.0, "maximum": 0.1 },
-    "raw_biometric_purged": { "type": "boolean", "const": true },
-    "eu_ai_act_art14_compliant": { "type": "boolean", "const": true },
+    "raw_biometric_purged": { "type": "boolean", "description": "データ生産者による自己申告値であり、検証済みの適合判定・法的準拠判定ではない[仮説]。" },
+    "eu_ai_act_art14_compliant": { "type": "boolean", "description": "データ生産者による自己申告値であり、検証済みの適合判定・法的準拠判定ではない[仮説]。" },
     "zk_proof_hex": { "type": "string", "pattern": "^0x[a-fA-F0-9]+$" }
   }
 }

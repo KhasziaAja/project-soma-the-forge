@@ -163,7 +163,7 @@ flowchart TD
         SAT_CRIT -- 未飽和 --> TIER1
         SAT_CRIT -- 臨界点超過 相転移発動 --> RECIPE_GEN[補空間微分 成功レシピ自動導出 x*]
 
-        RECIPE_GEN --> PRIOR_ART[Prior Art オンチェーン刻印 先行技術公知化]
+        RECIPE_GEN --> PRIOR_ART[存在証明オンチェーン刻印[仮説: 先行技術効果は未検証]]
         PRIOR_ART --> DNA_MODEL[D&A 開発モデル The Forge ✕ IPEX 結合]
 
         DNA_MODEL --> DAG_BUILD[有向非巡回グラフ DAG 依存関係構築]
@@ -183,7 +183,7 @@ flowchart TD
         PULSE_TOPO -- 位相変化確定 --> PULSE_SIG[真の市場予測シグナル P_signal 出力]
     end
 
-    subgraph SG6 [6. EU適合 4フェーズ タイムロック ガバナンス回路]
+    subgraph SG6 [6. EU指向 4フェーズ タイムロック ガバナンス回路[仮説: 準拠は未検証]]
         SLASH --> GOV_TRIG[不正検知 焦土作戦トリガー発動]
         GOV_TRIG --> GOV_P1{Phase 1: 着信確認 ACK 14日間}
 
@@ -226,7 +226,7 @@ flowchart TD
 | **Ch.3 Proof-of-Trust** | ROOTS物理代償・TFA 3層監査回路 | [03_proof_of_trust.ja.md](./docs/forge/ja/03_proof_of_trust.ja.md) | [03_proof_of_trust.en.md](./docs/forge/en/03_proof_of_trust.en.md) |
 | **Ch.4 Tokenomics** | D-LOG二重通貨・3軸動的境界線 | [04_tokenomics.ja.md](./docs/forge/ja/04_tokenomics.ja.md) | [04_tokenomics.en.md](./docs/forge/en/04_tokenomics.en.md) |
 | **Ch.5 D&A Model** | 開発モデル・動的ロイヤリティ分配 | [05_d_and_a_model.ja.md](./docs/forge/ja/05_d_and_a_model.ja.md) | [05_d_and_a_model.en.md](./docs/forge/en/05_d_and_a_model.en.md) |
-| **Ch.6 Governance** | ガバナンス防腐・EU適合4フェーズ回路 | [06_governance.ja.md](./docs/forge/ja/06_governance.ja.md) | [06_governance.en.md](./docs/forge/en/06_governance.en.md) |
+| **Ch.6 Governance** | ガバナンス防腐・EU指向4フェーズ回路[仮説: 準拠は未検証] | [06_governance.ja.md](./docs/forge/ja/06_governance.ja.md) | [06_governance.en.md](./docs/forge/en/06_governance.en.md) |
 | **Ch.7 The Pulse** | 予測インデックス・市場操作防腐 | [07_the_pulse.ja.md](./docs/forge/ja/07_the_pulse.ja.md) | [07_the_pulse.en.md](./docs/forge/en/07_the_pulse.en.md) |
 | **Ch.8 Legal Compliance** | 地政学・知財金庫シェルター・輸出管理 | [08_legal_compliance.ja.md](./docs/forge/ja/08_legal_compliance.ja.md) | [08_legal_compliance.en.md](./docs/forge/en/08_legal_compliance.en.md) |
 

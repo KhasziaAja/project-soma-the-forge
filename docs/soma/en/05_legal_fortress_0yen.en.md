@@ -119,7 +119,7 @@ With the aim of approaching compliance with GDPR Article 9 (special categories o
     "jurisdiction_mode": { "type": "string", "enum": ["JP_CIVIL_593", "US_CORP_OCCUPANCY"] },
     "housing_entity_id": { "type": "string", "pattern": "^ENT-A-[0-9]{6}$" },
     "data_entity_id": { "type": "string", "pattern": "^ENT-B-[0-9]{6}$" },
-    "capital_separation_verified": { "type": "boolean", "const": true },
+    "capital_separation_verified": { "type": "boolean", "description": "Self-declared by the data producer; not a verified conformity or legal-compliance determination [Hypothesis]." },
     "legal_basis_code": {
       "type": "string",
       "enum": ["JP_MINPO_593_USE_LOAN", "JP_SHAKUCHI_38_40", "US_1099_NEC_AB5_EXEMPT"]
@@ -156,8 +156,8 @@ With the aim of approaching compliance with GDPR Article 9 (special categories o
     "proof_id": { "type": "string", "format": "uuid" },
     "proving_scheme": { "type": "string", "enum": ["Groth16", "PLONK"] },
     "dp_epsilon_bound": { "type": "number", "minimum": 0.0, "maximum": 0.1 },
-    "raw_biometric_purged": { "type": "boolean", "const": true },
-    "eu_ai_act_art14_compliant": { "type": "boolean", "const": true },
+    "raw_biometric_purged": { "type": "boolean", "description": "Self-declared by the data producer; not a verified conformity or legal-compliance determination [Hypothesis]." },
+    "eu_ai_act_art14_compliant": { "type": "boolean", "description": "Self-declared by the data producer; not a verified conformity or legal-compliance determination [Hypothesis]." },
     "zk_proof_hex": { "type": "string", "pattern": "^0x[a-fA-F0-9]+$" }
   }
 }
@@ -212,6 +212,6 @@ $$\text{DeadMan}_{\text{flag}}(t) = \prod_{k \in \{\text{mmWave}, \text{Thermo},
   * Risk of US courts applying the Alter Ego doctrine across Entity A and Entity B if operational boundaries blur (See: SOMA Issues Top-15 #2 in [SOMA_ISSUES_EN.md](../../../issues/SOMA_ISSUES_EN.md); note: ISSUE-001 in that file concerns the 15-second donning rule, not this risk).
   * Potential friction between automated smart-lock deactivation and statutory prohibitions against self-help eviction under Japanese tenancy jurisprudence (See: SOMA Issues Top-15 #1 and ISSUE-016, smart-lock API authority, in [SOMA_ISSUES_EN.md](../../../issues/SOMA_ISSUES_EN.md); note: ISSUE-005 in that file concerns 512MB store-and-forward, not this risk).
   * False-positive Dead-Man Switch triggers during prolonged deep sleep caused by illness (See: ISSUE-014, dead-man switch, in [SOMA_ISSUES_EN.md](../../../issues/SOMA_ISSUES_EN.md); note: ISSUE-011 in that file concerns GPR-Index weighting, not this risk).
-* **Verification / PoC Requirements:** Formal cross-border legal opinions from Japanese real-estate/labor counsel and US employment/tax counsel on Entity A/B separation charters and Form 1099 automation are a precondition for treating any claim in this chapter as more than [Hypothesis]. The `eu_ai_act_art14_compliant: const true` schema field is a self-declaration by the data producer, not a verified conformity result [Hypothesis].
+* **Verification / PoC Requirements:** Formal cross-border legal opinions from Japanese real-estate/labor counsel and US employment/tax counsel on Entity A/B separation charters and Form 1099 automation are a precondition for treating any claim in this chapter as more than [Hypothesis]. The `eu_ai_act_art14_compliant` schema field is a self-declaration by the data producer, not a verified conformity result [Hypothesis].
 
 [← Chapter 4: Decentralized Tokenomics & Financial Engineering](./04_tokenomics_finance.en.md) | [Back to Index](../../../README.md) | [Chapter 6: Resilience & Architectural Extensibility →](./06_resilience_nasa_mode.en.md)

@@ -146,7 +146,7 @@ We present anticipated attack vectors and defense valves for the D&A model and d
 
 2. **Attack Vector: Stealth Commercialization & Royalty Bypass Attack**
    * **Method:** An enterprise views a D&A recipe and manufactures a product, yet bypasses licensing contracts and claims independent in-house development to evade royalty payments.
-   * **Defense Valve:** The SATORI engine continuously crawls post-release product specifications, compositional analyses, and patent gazettes to monitor topological fingerprint matches against D&A recipes. Upon detecting unauthorized commercialization, Chapter 6's "EU-Compliant 4-Phase Governance Circuit" automatically triggers, escalating from Cure Fee settlement to patent and supply-chain freeze (Scorched Earth protocol).
+   * **Defense Valve:** The SATORI engine continuously crawls post-release product specifications, compositional analyses, and patent gazettes to monitor topological fingerprint matches against D&A recipes. Upon detecting unauthorized commercialization, Chapter 6's "EU-Oriented 4-Phase Governance Circuit [Hypothesis: compliance unverified]" automatically triggers, escalating from Cure Fee settlement to patent and supply-chain freeze (Scorched Earth protocol).
 
 ## 5.6 Boundary Conditions & Known Limitations (Open Issues)
 
