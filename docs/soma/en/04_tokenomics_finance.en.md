@@ -167,4 +167,17 @@ $$\text{GPR}_{\text{index}}(r, t) = \text{clamp}_{[0.50, \; 2.50]}\left( \text{G
   * Legal friction between Future Earnings Liens in graduated factoring and statutory "payment of wages in full" mandates under national labor laws (See: [ISSUE-009](../../../issues/SOMA_ISSUES_EN.md)).
 * **Verification / PoC Requirements:** Monte Carlo stochastic FX-shock stress testing confirming insurance hedge pool insolvency probability $< 0.01\%$.
 
+## Grounding & Verification Requirements (batch 4 B-2)
+
+Status note (2026-12-20): the claims below remain [Hypothesis] / [Unverified]. This section does not ground them; it specifies exactly what evidence would be required before any of them may be stated as established, and cites only official sources verified on 2026-12-20. No legal conclusion is asserted.
+
+### B2-7. R2S economic cycle (Net_LMC -> 0, wholesale housing at 1/4 of retail, 3-split)
+- Current state: the 3-split ranges in this chapter (40-50% / 40-50% / 10-20%) sum to 0.9-1.2, so they cannot all hold simultaneously; Net_LMC -> 0 and the 1/4 wholesale claim have no household-level model behind them [Unverified].
+- Grounding required: (1) a per-household monthly cash-flow model with every inflow/outflow defined once (no identity double-counting: the same yen must not appear as both data revenue and rent offset); (2) break-even conditions stated as inequalities over named variables (data unit price, buyer demand, housing unit cost, occupancy); (3) sensitivity analysis for data-price decline as supply grows, and for buyer-demand shortfall; (4) the split ranges replaced by a single allocation rule that sums to 1.0 by construction (values themselves are a design decision, not changed here).
+- Measurement that would settle it: one pilot household-month ledger, published with the model, showing each line item's source.
+
+### B2-8 (part). Factoring LTV and GPR index
+- The LTV bound stated here (beta_LTV <= 0.50 against escrow-locked holdback) and any other LTV figure elsewhere in the corpus must be unified in one place with one definition (collateral scope, valuation time, who bears shortfall) before either number is relied on; until then both are [Unverified] design parameters.
+- GPR: grounding requires the index direction and base definitions, weights w_bm/w_cpi/w_fx with sources, and an explicit statement of who bears the cost when the clamp [0.50, 2.50] binds (worker, platform, or hedge pool). The 0.1% hedge-pool adequacy is [Needs empirical validation] via the Monte Carlo test already listed in this chapter, with parameters published.
+
 [← Chapter 3: Autonomous B2B Task Guild](./03_soma_guild_b2b.en.md) | [Back to Index](../../../README.md) | [Chapter 5: International Legal & Compliance Fortress →](./05_legal_fortress_0yen.en.md)
