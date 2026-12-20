@@ -13,6 +13,10 @@
 >
 > **Maturity tags:** [Defined] = definition or design requirement stated in this document; [Hypothesis] = unverified claim (including unverified legal hypotheses); [Not implemented] = no implementation exists yet; [Needs empirical validation] = requires a PoC or measurement before reliance.
 
+> **核の仮説 [仮説]：** 失敗の記録は取引可能な資産になる。売り手は失敗を売って資金を補填し、買い手は金で失敗を買って時間を節約する。身元を隠し通すことと、記録の偽装を防ぐことが、その成立条件である。身体センシング（SOMA）は、生存固定費の実測を通じてこの市場に接続する第二のエンジンとして位置づけられる。
+>
+> **崩れる条件：** 匿名化が破れて売り手に不利益が戻るか、偽装した失敗記録を安く流通させられることが示されれば、核の仮説は成立しない。
+
 本プロジェクトは、人間の悪意や制度のバグを前提とし、物理・金融・法務の3レイヤーで防腐化された自律型社会インフラ・システムです。
 
 
