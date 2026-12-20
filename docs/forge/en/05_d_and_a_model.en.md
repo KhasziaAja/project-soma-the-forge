@@ -158,4 +158,12 @@ We present anticipated attack vectors and defense valves for the D&A model and d
   * Cross-licensing conflicts with legacy mega-tech patent pools (See: [ISSUE-019](../../../issues/FORGE_ISSUES_EN.md)).
 * **Verification / PoC Requirements:** Gas cost and computational complexity benchmarks for batch royalty distribution over large-scale DAGs ($N > 10,000$ nodes) on L2 ZK-Rollups.
 
+## Grounding & Verification Requirements (batch 4 B-2)
+
+Status note (2026-12-20): the claims below remain [Hypothesis] / [Unverified]. This section does not ground them; it specifies exactly what evidence would be required before any of them may be stated as established, and cites only official sources verified on 2026-12-20. No legal conclusion is asserted.
+
+### B2-12 (part). Patron 200% ROI cap
+- The cap (cumulative payout <= 2.0 x principal) is a defined contract parameter; what is [Unverified] is everything around it: (1) the funding source and its sufficiency (which royalty stream, in what priority order, under what shortfall rule); (2) securities / collective-investment-scheme analysis for each jurisdiction where patrons are solicited — a capped return does not by itself remove an arrangement from securities regulation, and this must be examined by counsel before any solicitation; (3) tax and accounting treatment of patron payouts.
+- Until (1)-(3) exist, patron participation must be described only as a design hypothesis, never as an investment offer.
+
 [← Chapter 4 Economic & Tokenomics Mathematics: D-LOG Protocol](./04_tokenomics.en.md) | [Back to Index](../../../README.md) | [Chapter 6 Governance Anti-Corruptibility & International Compliance Circuit →](./06_governance.en.md)
