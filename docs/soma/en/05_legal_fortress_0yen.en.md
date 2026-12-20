@@ -214,4 +214,18 @@ $$\text{DeadMan}_{\text{flag}}(t) = \prod_{k \in \{\text{mmWave}, \text{Thermo},
   * False-positive Dead-Man Switch triggers during prolonged deep sleep caused by illness (See: ISSUE-014, dead-man switch, in [SOMA_ISSUES_EN.md](../../../issues/SOMA_ISSUES_EN.md); note: ISSUE-011 in that file concerns GPR-Index weighting, not this risk).
 * **Verification / PoC Requirements:** Formal cross-border legal opinions from Japanese real-estate/labor counsel and US employment/tax counsel on Entity A/B separation charters and Form 1099 automation are a precondition for treating any claim in this chapter as more than [Hypothesis]. The `eu_ai_act_art14_compliant` schema field is a self-declaration by the data producer, not a verified conformity result [Hypothesis].
 
+## Grounding & Verification Requirements (batch 4 B-2)
+
+Status note (2026-12-20): the claims below remain [Hypothesis] / [Unverified]. This section does not ground them; it specifies exactly what evidence would be required before any of them may be stated as established, and cites only official sources verified on 2026-12-20. No legal conclusion is asserted.
+
+### B2-1. Japan: Civil Code Art. 593 loan-for-use + corporate separation
+- Official text verified: Civil Code (e-Gov, Digital Agency) https://laws.e-gov.go.jp/law/129AC0000000089/20190701_430AC0000000072 (Art. 593 defines loan for use as gratuitous use; checked 2026-12-20). The statute text alone does not establish that this arrangement is gratuitous in substance.
+- Grounding required before reliance: (1) written opinion of Japanese real-estate counsel addressing substance-over-form consideration review (proportional rent offsets vs. data/labor contribution), with case law and commentary cited; (2) analysis of whether Art. 593 treatment and Act on Land and Building Leases Art. 38/40 fallback treatment can be satisfied simultaneously for the same occupancy; (3) a funding-flow diagram for Entity A showing the source of housing maintenance funds under zero inter-entity transfers (currently unresolved — if no source exists, the structure fails on arithmetic before law); (4) analysis of smart-lock deactivation vs. the prohibition on self-help eviction, including the lawful process (notice, court order) that would replace automated lockout.
+- Until (1)-(4) exist, residents' housing must not be conditioned on this structure in any deployment.
+
+### B2-2. US: 1099-NEC / AB5 ABC test / HUD FMR
+- Official sources verified: California DIR, Independent contractors / ABC test https://dir.ca.gov/dlse/FAQ_IndependentContractor.htm (prong B: work outside the hiring entity's usual course of business; checked 2026-12-20); IRS Instructions for Forms 1099-MISC and 1099-NEC https://www.irs.gov/pub/irs-pdf/i1099mec.pdf (checked 2026-12-20); HUD Fair Market Rents https://www.huduser.gov/portal/datasets/fmr.html (area rent standard for HUD programs; checked 2026-12-20).
+- Grounding required: (1) US employment-counsel analysis of prong B where guild work may be the platform's core business, plus state-by-state variation beyond California; (2) tax-counsel determination of whether HUD FMR (an area percentile rent) may be used as the fair market value of an individual in-kind benefit, and of the correct form (1099-NEC vs 1099-K vs W-2) per payment type; (3) automated e-filing is a precondition-gated feature: it must not be enabled before (1) and (2) are obtained in writing.
+- Issuing a Form 1099 does not itself establish independent-contractor status.
+
 [← Chapter 4: Decentralized Tokenomics & Financial Engineering](./04_tokenomics_finance.en.md) | [Back to Index](../../../README.md) | [Chapter 6: Resilience & Architectural Extensibility →](./06_resilience_nasa_mode.en.md)

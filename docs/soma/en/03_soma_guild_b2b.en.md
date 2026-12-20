@@ -298,4 +298,13 @@ $$
 
 * **Verification / PoC Requirements:** Benchmark integration-test pass rates and deadline adherence across post-decomposition enterprise legacy refactoring contracts.
 
+## Grounding & Verification Requirements (batch 4 B-2)
+
+Status note (2026-12-20): the claims below remain [Hypothesis] / [Unverified]. This section does not ground them; it specifies exactly what evidence would be required before any of them may be stated as established, and cites only official sources verified on 2026-12-20. No legal conclusion is asserted.
+
+### B2-8 (part). Guild unit prices, SOS, selection filter
+- Unit-price examples in this chapter (e.g. JPY 100,000 / 3 months decomposed into 50 x JPY 2,000 quests) are illustrative arithmetic, not market evidence [Unverified]. Grounding required: (1) overhead rate (AI Director cost, platform fee, payment cost) deducted before worker payout, stated per quest; (2) effective hourly rate at the stated unit price and target unit time, compared against applicable minimum-wage levels in each worker jurisdiction — if the effective rate falls below, the price or the unit time must change, not the comparison; (3) who bears re-chunking cost after SOS cascades.
+- SOS: grounding requires the evidence standard for distinguishing legitimate withdrawal from abuse, and an appeal path for workers penalized by the filter; penalty-free return and stake slashing must not both apply to the same event without a stated rule.
+- Selection filter: the 3-stage filter's criteria, false-rejection handling, and any protected-attribute proxy risk must be documented before the filter gates real livelihoods.
+
 [← Chapter 2: PAIOS Physical & Edge Sensing Layer](./02_paios_physical_mining.en.md) | [Back to Index](../../../README.md) | [Chapter 4: Decentralized Tokenomics & Financial Engineering →](./04_tokenomics_finance.en.md)

@@ -213,4 +213,12 @@ $$P_{\text{SIB}}(t) = \rho_{\text{SIB}} \cdot \max\left( 0, \; V_{\text{SIB}}(t)
   * Benefit offset and income-assessment friction between existing public welfare systems and in-kind credit distributions (See: [ISSUE-006](../../../issues/SOMA_ISSUES_EN.md)).
 * **Verification / PoC Requirements:** 12-month empirical tracking of municipal welfare/medical expenditure reductions and R2S cost-leverage ratios across a pilot cohort ($N \ge 100$ households).
 
+## Grounding & Verification Requirements (batch 4 B-2)
+
+Status note (2026-12-20): the claims below remain [Hypothesis] / [Unverified]. This section does not ground them; it specifies exactly what evidence would be required before any of them may be stated as established, and cites only official sources verified on 2026-12-20. No legal conclusion is asserted.
+
+### B2-9. SIB valuation formula and dual-layer narrative
+- Formula 1.2 sums welfare/medical/unemployment expenditure deltas per resident. Grounding required before any municipal claim: (1) measurement design — baseline period, comparison group or counterfactual, and how selection bias (residents who join differ from those who do not) is handled; (2) cashability: which deltas are actual budget savings vs. cost avoidance that cannot be paid out as P_SIB; (3) attribution window and double-counting guard across the three delta terms; (4) rho_SIB = 0.50 is a design parameter [Unverified], not an observed sharing rate.
+- Disclosure: the dual-layer translation matrix in this chapter is published. Grounding therefore also requires a disclosure policy stating that municipal counterparties receive the internal mechanical description on request; a narrative that cannot survive that disclosure must not be used in procurement.
+
 [← Back to Index](../../../README.md) | [Chapter 2: PAIOS Physical & Edge Sensing Layer →](./02_paios_physical_mining.en.md)

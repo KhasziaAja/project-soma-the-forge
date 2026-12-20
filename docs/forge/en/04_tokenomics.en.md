@@ -136,4 +136,11 @@ We present anticipated economic and market attack vectors against the D-LOG prot
   * Foundation treasury stagnation risk triggered by Floor-Price Buy-back guarantees in minor sectors (See: [ISSUE-015](../../../issues/FORGE_ISSUES_EN.md)).
 * **Verification / PoC Requirements:** Agent-based economic simulation (cadCAD) stress-testing $R_{\text{burn}}(t)$ convergence stability during supply spikes.
 
+## Grounding & Verification Requirements (batch 4 B-2)
+
+Status note (2026-12-20): the claims below remain [Hypothesis] / [Unverified]. This section does not ground them; it specifies exactly what evidence would be required before any of them may be stated as established, and cites only official sources verified on 2026-12-20. No legal conclusion is asserted.
+
+### B2-12 (part). Limited exclusive auction
+- Grounding required before any exclusive-license auction operates: (1) what exactly exclusivity covers (field, territory, duration, sublicensing) and what happens to existing public-layer disclosures — material already published cannot be made exclusive retroactively; (2) auction integrity rules (reserve, bid visibility, anti-collusion, failed-auction outcome); (3) securities/collective-investment analysis shared with the patron ROI-cap question (Chapter 5, B2-12) where auction proceeds fund patron payouts.
+
 [← Chapter 3 Proof-of-Trust Layer: ROOTS & TFA](./03_proof_of_trust.en.md) | [Back to Index](../../../README.md) | [Chapter 5 Integrated Development Model: D&A & Dynamic Royalty →](./05_d_and_a_model.en.md)
