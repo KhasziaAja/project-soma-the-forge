@@ -75,11 +75,36 @@ ROOTS 鑑定書および TFA 監査ログのデータ構造を以下に定義す
       "required": ["s_nns", "s_pt", "s_ao"]
     },
     "roots_score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "calibration_binding": {
+      "type": "object",
+      "description": "Calibration binding envelope (batch 4 (A); canonical policy in the profile repository). Binds this artifact to the exact non-public parameter set, circuit, and verification key behind the judgment, without disclosing their values. parameter_commitment MUST be salted or a Merkle root over individually salted leaves (bare hashes of low-entropy values are prohibited). parameter_commitment, circuit_hash, and verification_key_hash MUST be public inputs of the associated proof. Identity/consistency/validity/attribution: [Bound but non-public]. Parameter adequacy: [Unverified].",
+      "required": ["parameter_set_id", "parameter_commitment", "circuit_id", "circuit_hash", "verification_key_hash", "proof_system", "schema_version", "issuer_key_id", "valid_from", "valid_until", "revocation_ref"],
+      "additionalProperties": false,
+      "properties": {
+        "parameter_set_id": { "type": "string", "minLength": 1 },
+        "parameter_commitment": { "type": "string", "minLength": 1 },
+        "circuit_id": { "type": "string", "minLength": 1 },
+        "circuit_hash": { "type": "string", "minLength": 1 },
+        "verification_key_hash": { "type": "string", "minLength": 1 },
+        "proof_system": { "type": "string", "minLength": 1 },
+        "schema_version": { "type": "string", "minLength": 1 },
+        "issuer_key_id": { "type": "string", "minLength": 1 },
+        "valid_from": { "type": "string", "format": "date-time" },
+        "valid_until": { "type": "string", "format": "date-time" },
+        "supersedes": { "type": "string" },
+        "revocation_ref": { "type": "string", "minLength": 1 }
+      }
+    },
     "timestamp_unix": { "type": "integer" }
   },
-  "required": ["certificate_id", "data_hash", "physical_receipt", "tfa_audit_scores", "roots_score", "timestamp_unix"]
+  "required": ["certificate_id", "data_hash", "physical_receipt", "tfa_audit_scores", "roots_score", "calibration_binding", "timestamp_unix"]
 }
 ```
+
+
+### キャリブレーション束縛（第4弾(A)）[Defined format] [Not implemented registry]
+
+`ROOTS_TrustHash_Certificate` は `calibration_binding` エンベロープを必須とする（正準ポリシーはプロフィール・リポジトリ。ソルト付きコミットメント、低エントロピー値の素ハッシュ禁止。証明を添える場合は `parameter_commitment`/`circuit_hash`/`verification_key_hash` を公開入力とする）。エンベロープは `roots_score` の背後にある非公開キャリブレーション集合（フィルタ重み、閾値、ステーキング・パラメータ）へ証明書を束縛し、値は開示しない。格付け: 同一性・一貫性・有効期間・帰属 [Bound but non-public]、スコア・パラメータ妥当性 [Unverified]。エンベロープのない証明書はキャリブレーション同一性 [Unverified]。
 
 ## 3.3 Game Theory & Incentives
 
