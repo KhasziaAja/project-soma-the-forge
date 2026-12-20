@@ -13,6 +13,10 @@ A unified, self-sovereign systemic framework combining edge physical sensing, a 
 > **成熟度タグ:** [定義済み]=本書内の定義・設計要件、[仮説]=未検証の主張（未検証の法務仮説を含む。弁護士・裁判所・規制当局・実験による検証前）、[未実装]=実装なし、[要実証]=依拠前にPoC・測定が必要。本リポジトリの法務・匿名化・生理ゲートに関する主張は、明示がない限り[仮説]／[要実証]であり、設計提案であって法的助言や準拠の保証ではない。
 
 
+> **Core hypothesis [Hypothesis]:** Records of failure can become tradable assets. The seller sells failure to replenish funds; the buyer buys failure with money to save time. Keeping identity hidden and preventing forgery of the records are the conditions for this to hold. Body sensing (SOMA) is positioned as a second engine connecting to this market through direct measurement of survival fixed costs.
+>
+> **Falsified if:** anonymization is broken and disadvantage returns to the seller, or forged failure records can be circulated cheaply.
+
 > **Terminology:** In this repository, **Tier** denotes only the economic access / license tier (e.g. the D-LOG time-window tiers: Tier 1 exclusive auction, Tier 2 quasi-general license, Tier 3 public commons; Protocol 0 data-provision tiers). The disclosure layer (Public / Foundry Core) and assurance grades (Assurance Level A / B / C) used in other repositories are orthogonal axes and are not what these Tiers mean.
 
 ### Architecture Highlights
